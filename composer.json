@@ -7,14 +7,21 @@
         "php": ">=8.2",
         "ext-ctype": "*",
         "ext-iconv": "*",
+        "ext-sqlite3": "*",
+        "doctrine/doctrine-bundle": "^2.16",
+        "doctrine/orm": "^3.5.2",
         "symfony/console": "7.3.*",
         "symfony/dotenv": "7.3.*",
-        "symfony/flex": "^2",
+        "symfony/flex": "^2.8.2",
         "symfony/framework-bundle": "7.3.*",
         "symfony/runtime": "7.3.*",
         "symfony/yaml": "7.3.*"
     },
     "require-dev": {
+        "brianium/paratest": "^7.12",
+        "dama/doctrine-test-bundle": "^8.3.1",
+        "phpunit/phpunit": "^12.3.8",
+        "zenstruck/foundry": "^2.6.3"
     },
     "config": {
         "allow-plugins": {
